@@ -1,0 +1,197 @@
+{
+ "stations": [
+  {
+   "id": "gal",
+   "name_key": "st_gal",
+   "jingle": "audio/radio/gal/gal_id.ogg",
+   "items": [
+    {
+     "file": "audio/radio/gal/gal_01.ogg",
+     "seconds": 157.1,
+     "kind": "music",
+     "scale": "mixolydian",
+     "bpm": 99.1
+    },
+    {
+     "file": "audio/radio/gal/gal_02.ogg",
+     "seconds": 157.1,
+     "kind": "music",
+     "scale": "major",
+     "bpm": 92.9
+    },
+    {
+     "file": "audio/radio/gal/gal_03.ogg",
+     "seconds": 157.3,
+     "kind": "music",
+     "scale": "major",
+     "bpm": 94.2
+    },
+    {
+     "file": "audio/radio/gal/gal_04.ogg",
+     "seconds": 156.1,
+     "kind": "music",
+     "scale": "mixolydian",
+     "bpm": 93.4
+    },
+    {
+     "file": "audio/radio/gal/gal_05.ogg",
+     "seconds": 157.0,
+     "kind": "music",
+     "scale": "mixolydian",
+     "bpm": 88.2
+    }
+   ],
+   "talk_subtitles": [
+    "גל פתוח — הדרך שלכם, הקצב שלכם."
+   ],
+   "voice_recordings": 0,
+   "music_seconds": 784.6
+  },
+  {
+   "id": "kezev",
+   "name_key": "st_kezev",
+   "jingle": "audio/radio/kezev/kezev_id.ogg",
+   "items": [
+    {
+     "file": "audio/radio/kezev/kezev_01.ogg",
+     "seconds": 158.0,
+     "kind": "music",
+     "scale": "hijaz",
+     "bpm": 121.6
+    },
+    {
+     "file": "audio/radio/kezev/kezev_02.ogg",
+     "seconds": 157.5,
+     "kind": "music",
+     "scale": "hijaz",
+     "bpm": 121.9
+    },
+    {
+     "file": "audio/radio/kezev/kezev_03.ogg",
+     "seconds": 156.1,
+     "kind": "music",
+     "scale": "dorian",
+     "bpm": 109.0
+    },
+    {
+     "file": "audio/radio/kezev/kezev_04.ogg",
+     "seconds": 157.4,
+     "kind": "music",
+     "scale": "minor",
+     "bpm": 120.5
+    },
+    {
+     "file": "audio/radio/kezev/kezev_05.ogg",
+     "seconds": 156.2,
+     "kind": "music",
+     "scale": "minor",
+     "bpm": 116.8
+    }
+   ],
+   "talk_subtitles": [
+    "אתם בקצב מקומי. עוד רגע חוזרים למוזיקה, ובינתיים משאירים מרווח."
+   ],
+   "voice_recordings": 0,
+   "music_seconds": 785.2
+  },
+  {
+   "id": "layla",
+   "name_key": "st_layla",
+   "jingle": "audio/radio/layla/layla_id.ogg",
+   "items": [
+    {
+     "file": "audio/radio/layla/layla_01.ogg",
+     "seconds": 157.8,
+     "kind": "music",
+     "scale": "minor",
+     "bpm": 67.8
+    },
+    {
+     "file": "audio/radio/layla/layla_02.ogg",
+     "seconds": 155.5,
+     "kind": "music",
+     "scale": "minor",
+     "bpm": 67.2
+    },
+    {
+     "file": "audio/radio/layla/layla_03.ogg",
+     "seconds": 157.6,
+     "kind": "music",
+     "scale": "minor",
+     "bpm": 67.9
+    },
+    {
+     "file": "audio/radio/layla/layla_04.ogg",
+     "seconds": 157.8,
+     "kind": "music",
+     "scale": "minor",
+     "bpm": 69.3
+    },
+    {
+     "file": "audio/radio/layla/layla_05.ogg",
+     "seconds": 157.9,
+     "kind": "music",
+     "scale": "dorian",
+     "bpm": 66.2
+    }
+   ],
+   "talk_subtitles": [
+    "כאן לילה בדרך. העיר נרגעת, האורות נדלקים, ואתם בוחרים לאן ממשיכים."
+   ],
+   "voice_recordings": 0,
+   "music_seconds": 786.6
+  },
+  {
+   "id": "kol",
+   "name_key": "st_kol",
+   "jingle": "audio/radio/kol/kol_id.ogg",
+   "items": [
+    {
+     "file": "audio/radio/kol/kol_01.ogg",
+     "seconds": 155.9,
+     "kind": "music",
+     "scale": "major",
+     "bpm": 92.0
+    },
+    {
+     "file": "audio/radio/kol/kol_02.ogg",
+     "seconds": 158.0,
+     "kind": "music",
+     "scale": "major",
+     "bpm": 89.2
+    },
+    {
+     "file": "audio/radio/kol/kol_03.ogg",
+     "seconds": 157.5,
+     "kind": "music",
+     "scale": "major",
+     "bpm": 94.1
+    },
+    {
+     "file": "audio/radio/kol/kol_04.ogg",
+     "seconds": 156.0,
+     "kind": "music",
+     "scale": "major",
+     "bpm": 95.1
+    },
+    {
+     "file": "audio/radio/kol/kol_05.ogg",
+     "seconds": 155.6,
+     "kind": "music",
+     "scale": "major",
+     "bpm": 93.8
+    }
+   ],
+   "talk_subtitles": [
+    "גל פתוח — הדרך שלכם, הקצב שלכם.",
+    "אתם בקצב מקומי. עוד רגע חוזרים למוזיקה, ובינתיים משאירים מרווח.",
+    "כאן לילה בדרך. העיר נרגעת, האורות נדלקים, ואתם בוחרים לאן ממשיכים.",
+    "דנה: מה הכי חסר לך בנסיעה ארוכה? יואב: מקום לעצור לקפה. דנה: אז היום מצאנו לכם חניון עם נוף.",
+    "בקול העיר: בשדרות החוף פתחו הבוקר את הטיילת המחודשת. זה תוכן בדיוני של עולם המשחק.",
+    "טיפ לנהיגה רגועה: שומרים מרחק, מאטים מוקדם, ונותנים להולכי הרגל לסיים לחצות."
+   ],
+   "voice_recordings": 0,
+   "music_seconds": 783.0
+  }
+ ]
+}

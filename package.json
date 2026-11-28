@@ -1,0 +1,35 @@
+{
+  "name": "nativ-web",
+  "version": "3.0.0",
+  "description": "NATIV 3.0 - REALISM EDITION / MADE BY ALUFI (WebXR)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "assets": "bash tools/build-assets.sh",
+    "test": "node tests/run.mjs",
+    "deploy:cf": "npm run build && npx wrangler pages deploy dist --project-name nativ-vr --branch main",
+    "credits": "node tools/credits.mjs && cp CREDITS.md public/CREDITS.md"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.14.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.1.1",
+    "@gltf-transform/core": "^4.1.1",
+    "@gltf-transform/extensions": "^4.1.1",
+    "@gltf-transform/functions": "^4.1.1",
+    "@types/three": "^0.170.0",
+    "@webxr-input-profiles/assets": "^1.0.19",
+    "iwer": "^2.8.0",
+    "meshoptimizer": "^0.22.0",
+    "sharp": "^0.33.5",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

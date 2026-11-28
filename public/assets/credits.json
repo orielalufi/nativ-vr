@@ -1,0 +1,240 @@
+[
+  {
+    "asset": "street_lamp_01",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/street_lamp_01",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "rollershutter_window_01",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/rollershutter_window_01",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "water_manhole_cover",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/water_manhole_cover",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "fire_hydrant",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/fire_hydrant",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "utility_box_01",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/utility_box_01",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/jacaranda_tree",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "planter_box_01",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/planter_box_01",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "painted_wooden_bench",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/painted_wooden_bench",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "concrete_road_barrier_02",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "shrub_03",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/shrub_03",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "asphalt_02",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "checkered_pavement_tiles",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/checkered_pavement_tiles",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "concrete_floor_01",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/concrete_floor_01",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "beige_wall_001",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/beige_wall_001",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "brushed_concrete",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/brushed_concrete",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "kloofendal_48d_partly_cloudy_puresky",
+    "kind": "hdri",
+    "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "venice_sunset",
+    "kind": "hdri",
+    "source": "https://polyhaven.com/a/venice_sunset",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "moonless_golf",
+    "kind": "hdri",
+    "source": "https://polyhaven.com/a/moonless_golf",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "CarConcept",
+    "kind": "vehicle model (exterior + interior)",
+    "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+    "license": "CC-BY 4.0 (logos/trademarks excluded)",
+    "author": "Khronos Group / Eric Chadwick (optimization), from a CC0 model by \"Unity Fan\" on Sketchfab"
+  },
+  {
+    "asset": "generic-hand left/right",
+    "kind": "rigged hand models",
+    "source": "https://github.com/immersive-web/webxr-input-profiles",
+    "license": "MIT",
+    "author": "Amazon / W3C Immersive Web"
+  },
+  {
+    "asset": "covered_car",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/covered_car",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "shrub_01",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/shrub_01",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "gravel_concrete_03",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/gravel_concrete_03",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "coast_sand_01",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/coast_sand_01",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "red_brick_03",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/red_brick_03",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "aerial_grass_rock",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "potsdamer_platz",
+    "kind": "hdri",
+    "source": "https://polyhaven.com/a/potsdamer_platz",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "Soldier",
+    "kind": "rigged human (pedestrian)",
+    "source": "https://github.com/mrdoob/three.js/tree/r170/examples/models/gltf/Soldier.glb",
+    "license": "Mixamo (Adobe) character, redistributed in the three.js examples; Mixamo content is royalty-free for use inside games. Replace with your own Mixamo export before a commercial release.",
+    "author": "Adobe Mixamo / three.js examples"
+  },
+  {
+    "asset": "Michelle",
+    "kind": "rigged human (pedestrian)",
+    "source": "https://github.com/mrdoob/three.js/tree/r170/examples/models/gltf/Michelle.glb",
+    "license": "Mixamo (Adobe) character, redistributed in the three.js examples; Mixamo content is royalty-free for use inside games. Replace with your own Mixamo export before a commercial release.",
+    "author": "Adobe Mixamo / three.js examples"
+  },
+  {
+    "asset": "island_tree_01",
+    "kind": "model",
+    "source": "https://polyhaven.com/a/island_tree_01",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "bark_brown_02",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "metal_plate",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/metal_plate",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  },
+  {
+    "asset": "leather_red_03",
+    "kind": "texture",
+    "source": "https://polyhaven.com/a/leather_red_03",
+    "license": "CC0 1.0",
+    "author": "Poly Haven"
+  }
+]
