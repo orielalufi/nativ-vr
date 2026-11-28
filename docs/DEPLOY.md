@@ -1,5 +1,7 @@
 # Deploy to a stable HTTPS URL
 
+**Live:** https://orielalufi.github.io/nativ-vr/ — GitHub Pages from https://github.com/orielalufi/nativ-vr (Option B below). To update: commit and `git push`; the workflow tests, builds and redeploys to the same URL.
+
 The game is a static site (`npm run build` → `dist/`, ~39 MB). WebXR needs HTTPS; every option below provides it. Updates go to the same URL.
 
 ## Option A — Cloudflare Pages (recommended: free, fast, large files OK)

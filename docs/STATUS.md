@@ -2,7 +2,7 @@
 
 WebXR rebuild of "נתיב — ישראל על ההגה". Stack: three.js 0.170 + Rapier 0.14 (vehicle controller) + TypeScript + Vite, static site, no APK.
 
-**Publishing: NOT published yet.** No public URL exists. Deploying needs one login on a hosting account (see `docs/DEPLOY.md`). Nothing below claims an online URL.
+**Published: https://orielalufi.github.io/nativ-vr/** (GitHub Pages, repo https://github.com/orielalufi/nativ-vr; every push to main runs the 24 tests, builds and redeploys). Verified 2026-11-28 in Chromium: 62 resources, 0 failed, 0 console errors, menu → drive, engine start with brake, D, car moves. The first deploy showed a car-paint shader compile error (shared material patched 8×) — fixed in the second deploy.
 
 ## How it was tested
 | Test | Where | Result |

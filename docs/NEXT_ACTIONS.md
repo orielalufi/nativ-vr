@@ -1,6 +1,6 @@
 # Next actions (in order)
 
-1. **Publish** (blocked on one login — `docs/DEPLOY.md`). Then open the URL on the Quest and run `docs/QUEST_CHECKLIST.md`.
+1. **On the Quest:** open https://orielalufi.github.io/nativ-vr/ in Quest Browser and run `docs/QUEST_CHECKLIST.md`.
 2. **Performance to Quest budget** (target 72 Hz on Quest 2 / 90 Hz on Quest 3, measured with the in-game `__nativ.stats.xrFps` and OVR Metrics Tool):
    - merge the player car's static parts by material (157 draw calls today);
    - mirror cameras: render a reduced layer set (no small props/people) and drop to every 3rd frame on חלק;

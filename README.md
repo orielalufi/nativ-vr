@@ -1,5 +1,7 @@
 # נתיב — ישראל על ההגה · NATIV 3.0 — REALISM EDITION / MADE BY ALUFI
 
+**שחק עכשיו ב־VR:** https://orielalufi.github.io/nativ-vr/
+
 WebXR driving simulator for Meta Quest (and desktop browsers), set in the fictional Israeli city נאות החוף. Credit: נוצר על ידי alufi.
 
 - Run locally: `npm install`, `npm run dev` (desktop mode; add `?emulate=quest3` to test the VR path with Meta IWER).
