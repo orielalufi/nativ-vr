@@ -69,6 +69,8 @@ export class DamageModel {
     vec4 nCar = vec4(transformed, 1.0);
     vCarPos = (uCarInv * modelMatrix * nCar).xyz;`;
   private patchPaint(m: THREE.MeshStandardMaterial) {
+    if (m.userData.nativDamage) return; // shared material: patch once
+    m.userData.nativDamage = true;
     const prev = m.onBeforeCompile;
     m.onBeforeCompile = (sh, r) => {
       prev?.call(m, sh, r);
@@ -91,12 +93,14 @@ export class DamageModel {
           float scr = scratchMask(vCarPos);
           diffuseColor.rgb = mix(diffuseColor.rgb, mix(vec3(0.55, 0.56, 0.58), vec3(0.72, 0.72, 0.7), dHash(floor(vCarPos * 400.0))), scr);
           roughnessFactor = mix(roughnessFactor, 0.62, scr);`)
-        .replace('#include <clearcoat_normal_fragment_begin>', '#include <clearcoat_normal_fragment_begin>\n#ifdef USE_CLEARCOAT\n material.clearcoat *= 1.0 - scr;\n#endif');
+        .replace('#include <lights_physical_fragment>', '#include <lights_physical_fragment>\n#ifdef USE_CLEARCOAT\n material.clearcoat *= 1.0 - scr;\n#endif');
     };
     m.customProgramCacheKey = () => 'nativ-paint-damage';
     m.needsUpdate = true;
   }
   private patchLight(m: THREE.MeshStandardMaterial, front: boolean) {
+    if (m.userData.nativDamage) return;
+    m.userData.nativDamage = true;
     m.onBeforeCompile = (sh) => {
       Object.assign(sh.uniforms, this.uniforms);
       sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nuniform mat4 uCarInv; varying vec3 vCarPos;')
